@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#projeck{
+    background-color: #0B0B22;
+    padding-bottom: 10px;
+
+    margin: auto;
+    
+}
+.container{
+
+    margin: auto;
+}
+a{
+   text-decoration: none; 
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+align-items: center;
+padding: 10px;
+nav ul{
+    display: flex;
+    gap: 50px;
+    list-style:none ;
+}
+button{
+    background-color: rgb(35, 34, 34);
+    color: white;
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+}
+
+.section-one{
+    width: 601px;
+    margin: auto;
+    padding: 136px 0 101px 0;
+    flex-direction: column;
+gap: 50px;
+text-align: center;
+display: flex;
+    h4{
+        color: aqua;
+
+    }
+    h1{
+        color: white;
+        font-size: 40px;
+        font-weight: 700;
+        line-height: 1;
+        
+    }
+    p{
+        color: gray;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 1;
+    }
+}
+button{
+    padding: 10px 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: grey;
+    color: white;
+}
+.quote{
+    background-color: rgba(96, 22, 252, 1);
+    color: white;
+
+}
+.section-two{
+    display: flex;
+    margin-top: 30px;
+    gap: 50px;
+    h5{
+    color: white;
+    padding: 30px 0;
+    font-size: 18px;
+    font-weight: 700;
+    
+   } 
+}
+.book{
+    background-color: rgba(255, 255, 255, 0.05);
+ padding: 50px;
+ 
+
+}
+ h5{
+    color: white;
+    padding: 30px 0;
+    font-size: 18px;
+    font-weight: 700;
+    
+   } 
+    p{
+    color: grey;
+     font-size: 16px;
+    font-weight: 500;
+    padding-right: 60px;
+    line-height: 1;
+   }
+footer{
+    display: flex;
+    justify-content: center;
+    gap: 61px;
+    padding: 30px 0;
+    border-bottom: 1px solid black;
+    margin-top: 50px;
+border-top: 1px solid grey;
+
+}
